@@ -1,0 +1,10 @@
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BlazorApp1\BookingApi\Tests\obj\Debug\net8.0\BookingApi.Tests.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BlazorApp1\BookingApi\Tests\obj\Debug\net8.0\BookingApi.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BlazorApp1\BookingApi\Tests\obj\Debug\net8.0\BookingApi.Tests.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BlazorApp1\BookingApi\Tests\obj\Debug\net8.0\BookingApi.Tests.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BlazorApp1\BookingApi\Tests\obj\Debug\net8.0\BookingApi.Tests.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\Tests\obj\Debug\net8.0\BookingApi.Tests.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\Tests\obj\Debug\net8.0\BookingApi.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\Tests\obj\Debug\net8.0\BookingApi.Tests.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\Tests\obj\Debug\net8.0\BookingApi.Tests.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\Tests\obj\Debug\net8.0\BookingApi.Tests.csproj.CoreCompileInputs.cache

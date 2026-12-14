@@ -1,0 +1,13 @@
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\obj\Debug\net8.0\BookingApi.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\obj\Debug\net8.0\HotReload\browser-tools-key.public.json
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\obj\Debug\net8.0\HotReload\browser-tools-key.private.json
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\obj\Debug\net8.0\BookingApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\obj\Debug\net8.0\BookingApi.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\obj\Debug\net8.0\BookingApi.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\obj\Debug\net8.0\BookingApi.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\obj\Debug\net8.0\BookingApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\VS ASP.NET\BookingApi\obj\Debug\net8.0\BookingApi.MvcApplicationPartsAssemblyInfo.cache
